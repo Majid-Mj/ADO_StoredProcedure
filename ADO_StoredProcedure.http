@@ -1,0 +1,6 @@
+@ADO_StoredProcedure_HostAddress = http://localhost:5153
+
+GET {{ADO_StoredProcedure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
